@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.DS_Store
+.env
+# dataset images and trained models (large, download or create locally)
+data/*
+!data/README.md
+*.keras
+*.h5
+*.pkl
